@@ -126,7 +126,7 @@ is restored automatically. Roll back manually at any time from the GUI or:
 /opt/linustart/venv/bin/python -m linustart.updater rollback
 ```
 
-**Verified downloads.** The `Release assets` workflow attaches
+**Verified downloads.** The `Release Assets` workflow attaches
 `linustart-<tag>.tar.gz` and a `SHA256SUMS` file to every published release.
 The panel and `install.sh` download that archive and refuse it if the checksum
 does not match. Releases without `SHA256SUMS` (older ones) still install, with a
