@@ -28,3 +28,14 @@ updates:
     ignore:
       - dependency-name: "setuptools"
         update-types: ["version-update:semver-major", "version-update:semver-minor"]
+
+  # The actions used by the CI and release workflows, batched into one PR.
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    open-pull-requests-limit: 5
+    groups:
+      github-actions:
+        patterns:
+          - "*"
