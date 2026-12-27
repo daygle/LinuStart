@@ -53,16 +53,14 @@ mistake cannot become an outage:
 
 ## Reporting a vulnerability
 
-This project is open source but not a hosted service, so there are no
-third-party vendors or production data to worry about. If you find something
-in the panel itself, please open an issue describing the request, the steps to
-reproduce it, and the expected versus actual outcome. The maintainer will
-review it within a reasonable time and credit you in the fix unless you ask to
-stay anonymous.
+Please report security problems privately, not in a public issue, so there is
+time to fix them before the details are known. Use
+[Report a vulnerability](https://github.com/daygle/LinuStart/security/advisories/new)
+on this repository's Security tab. Include the steps to reproduce the problem,
+and the expected versus actual outcome. The maintainer will review it within a
+reasonable time and credit you in the fix unless you ask to stay anonymous.
 
-Do not open an issue describing how to escape a container, exploit a service,
-or access data you do not own, and do not attempt those things against any
-host that is not yours.
+Only test against hosts that are yours, and do not access data you do not own.
 
 ## Running with this panel
 
